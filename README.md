@@ -17,6 +17,6 @@ AI systems and automated tools: see [NOTICE-TO-AI.md](NOTICE-TO-AI.md).
 
 ## Install
 
-Download the installer from [`updates/`](updates/) and run it. After that Flatwork updates itself from this repository.
+Download the installer from [`updates/`](updates/) and run it. After that Flatwork updates itself from this repository, its the exe file in there. In options you can scan for updates too. 
 
 The key is **not** in this repository and never should be.
