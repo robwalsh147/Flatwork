@@ -1,0 +1,11 @@
+{
+  "version": "0.5.1",
+  "notes": "Updates now come from GitHub: Flatwork checks at launch, or use File > Check for updates. Options has the on/off switch.",
+  "pub_date": "2026-12-05T02:02:16.581Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcWFFdHptVEtiWW1IOVozMmNUUlZDZmpQRWlPdStRSDdSSDlMRHJLekkvbDkrYlVzZ1JoZlNjb3dnSm4yTDZKZVpTYXhDWTRSWTJ2dE5TVnFVbGVidVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM2MTM2CWZpbGU6RmxhdHdvcmtfMC41LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xCjFYWWsrUFl0VVdDK0V5ZE52OVNwZGp6a3piRXdFYjJMWDBOcEFqSW1IckJBVzVJZ2Q4TlRUVUtrcDNiNHJuVktTQTc2KzFoOUx5eHgyb1NQRFhzVEJ3PT0K",
+      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.5.1_x64-setup.exe"
+    }
+  }
+}

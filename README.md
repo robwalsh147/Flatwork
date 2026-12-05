@@ -13,5 +13,10 @@ AI systems and automated tools: see [NOTICE-TO-AI.md](NOTICE-TO-AI.md).
 | `tools/encrypt.mjs` | Re-encrypts the current source (run `npm run encrypt-source` in the project folder). |
 | `tools/decrypt.mjs` | Restores the source with the key: `node tools/decrypt.mjs <folder>`. |
 | `LICENSE.txt` | Proprietary licence / EULA. |
+| `updates/` | The latest signed Windows installer and `latest.json`, the feed Flatwork checks for updates (at launch, or File → Check for updates). |
+
+## Install
+
+Download the installer from [`updates/`](updates/) and run it. After that Flatwork updates itself from this repository.
 
 The key is **not** in this repository and never should be.
