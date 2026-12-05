@@ -1,0 +1,70 @@
+FLATWORK - END USER LICENSE AGREEMENT AND PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026 RW. All rights reserved.
+
+Flatwork (the "Software"), including its source code, object code, installers,
+user interface, icons, artwork, documentation, procedural generators, file
+formats and all related materials, is the exclusive property of RW and is
+protected by copyright law and international treaties. The Software is
+licensed, not sold.
+
+1. GRANT OF LICENSE
+   Subject to this Agreement, RW grants you a personal, non-exclusive,
+   non-transferable, revocable license to install and use one copy of the
+   Software, in executable form only, for creating your own 3D content.
+
+2. YOUR CONTENT
+   Models, textures and other content you create with the Software belong to
+   you. Third-party CC0 materials downloaded through the Software (Poly Haven,
+   ambientCG) remain under their own CC0 terms.
+
+3. RESTRICTIONS
+   Except where expressly permitted in writing by RW, you may NOT:
+   a) copy, reproduce, publish, distribute, sell, rent, lease, sublicense or
+      otherwise make the Software or any part of it available to others;
+   b) modify, translate, adapt or create derivative works based on the
+      Software, its source code, or its design;
+   c) decompile, disassemble, de-obfuscate, reverse engineer, or otherwise
+      attempt to derive the source code, algorithms or structure of the
+      Software, except to the extent such restriction is prohibited by law;
+   d) remove, alter or obscure any copyright notice, license, signature or
+      attribution to RW;
+   e) use the Software or its source code to train, fine-tune, evaluate, or
+      prompt any machine-learning or
+      artificial-intelligence system for the purpose of reproducing, cloning,
+      or creating a competing product;
+   f) use any automated tool, including AI assistants or code generators, to
+      copy, rewrite, re-implement or "clean-room" the Software or substantial
+      parts of it.
+
+4. SOURCE CODE
+   Any access you may have to the source code (including encrypted or
+   decrypted copies) does not grant any additional rights. The source code is
+   confidential and a trade secret of RW.
+
+5. OWNERSHIP
+   RW retains all right, title and interest in and to the Software, including
+   all intellectual property rights. No rights are granted except those
+   expressly stated in this Agreement.
+
+6. TERMINATION
+   This license ends automatically if you breach any of its terms. On
+   termination you must stop using and destroy all copies of the Software.
+
+7. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+8. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL RW BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+   INCLUDING LOSS OF DATA OR WORK, ARISING FROM OR IN CONNECTION WITH THE
+   SOFTWARE OR ITS USE.
+
+9. GENERAL
+   If any provision of this Agreement is held unenforceable, the remaining
+   provisions remain in effect. This Agreement is the entire agreement
+   between you and RW regarding the Software.
+
+By installing or using the Software you agree to these terms.
+For permissions or licensing enquiries, contact RW.
