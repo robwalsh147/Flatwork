@@ -1,11 +1,11 @@
 {
-  "version": "0.6.1",
-  "notes": "Picture import works much better on real pictures: picks the background threshold automatically, fills shaded or shiny gaps inside the subject, drops stray specks. A single rounded outline is now as thick as it is wide instead of 4 m deep.",
-  "pub_date": "2026-12-09T20:13:30.894Z",
+  "version": "0.7.0",
+  "notes": "Picture import: click the one thing you want and everything else is dropped; the background is found by following its colour in from the edges; Keep / Remove brushes fix the edges. Texture it with the picture: colour, height, normal, roughness and AO maps made from the cut-out. Painted shapes have smoother edges, and the paint guide no longer cuts through the model.",
+  "pub_date": "2026-12-09T20:22:26.201Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcVFTd1ErYkhMcXlvTkptZlZ3TjJpdmdHTU1rU2R2SmtlN1hOWHV2dE9iZjJuRjIraTNja0Q4dTc3UU5BVzAvWDRqWlNkZWFBOGVRY2NmekhXcm90endrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ3MjEwCWZpbGU6RmxhdHdvcmtfMC42LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xCm9nK0xyUndpNE1sd2VIQzhndG9WZ0d6N2NVVVA1MkFVaWphSmpiMHJidUE2TTYvWHhyZUdzeUFtWkNpdjBaK0oveGVieXc4NGdTYXJhSFlkTHNqQUNBPT0K",
-      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.6.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcVVKS2VZdVlmTGlBK0hGNlArRWdTc0t3MWpZWmxRbmVZYnBtUWthcXdzbnFiM0VCQTVtUHl4ZnhSZGQ3MUl2UGJUUWd6N2lveFJnUXdTa1NlQ2hRaUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ3NzQ1CWZpbGU6RmxhdHdvcmtfMC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4wCnpYYU1teDdqdThSV3FLVFpJQXRaSlhDTUJTYWgyWCtVa2RaRzBlVUExVXN0Rm4zRzU5alorS08xWUNxaTVKdXJEQ0lhOUFkS0NCUkFNQjlZcERBSEFBPT0K",
+      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.7.0_x64-setup.exe"
     }
   }
 }
