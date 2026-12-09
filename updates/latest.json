@@ -1,11 +1,11 @@
 {
-  "version": "0.8.2",
-  "notes": "0.8.2: Claude link. Switch on File > Let Claude use Flatwork and Claude (through the Flatwork MCP server in the mcp folder) can see the scene and the photo, load photos, make and adjust parts in Photo to Model, move the camera and take screenshots, live while you watch. Off by default, local only. Also removes the quests, XP, levels and journal.",
-  "pub_date": "2026-12-09T21:27:43.437Z",
+  "version": "0.8.3",
+  "notes": "0.8.3: Photo tray. In Photo to Model, drop all your pictures of a ship onto the panel (or click Add photos). They stay in the tray between sessions; click one to use it as the side, stern, bow or top photo. Claude can look through the tray and pick photos for each view through the Claude link.",
+  "pub_date": "2026-12-09T21:41:14.978Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcWYzMkh6RnJQdHZxVk8yVmszSjhuaTUzQXVvMUtMaWNzb0VrMkhqZVdybHhyOVR5eWZ4QTIvYUZSM2NGYytsTWpHN1E2SGhIRVplQy94T2NqMWgzZ3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUxNjYyCWZpbGU6RmxhdHdvcmtfMC44LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4yCmludmo4b2RGcnZ2ckJ3YnVGVElRK3crNEVWQ3d5QWdxSHl2UlY0N0YxczRCNVdVa1RSTHdBdnFVb0hiVXRRTEFqZG81SXVBUVI3OGRxdTNOdkZNMUF3PT0K",
-      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.8.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcVZvZnNnVjQzTVpTQWVROTRlNXRnNkpqcVo2eDc5cVpDcG9sQ3libmc0WWdhcGVETXpPb1JRNHVCWWZ3Vno0TFRoUk02Q2RMQSt2UUZZYm42TGtQU1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUyNDc0CWZpbGU6RmxhdHdvcmtfMC44LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4zCm9lcjBISVg0aGIrVXFGOWswRFUyd2dtSHRQNkh5c240b1kxNUlhcE1xbmxCOHRGWm82YzdwLzBzeG1iODFjN3l4RGJuQjlJRFcxZmpGWmF4SjBuK0FRPT0K",
+      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.8.3_x64-setup.exe"
     }
   }
 }
