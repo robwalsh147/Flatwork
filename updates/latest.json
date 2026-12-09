@@ -1,11 +1,11 @@
 {
-  "version": "0.8.3",
-  "notes": "0.8.3: Photo tray. In Photo to Model, drop all your pictures of a ship onto the panel (or click Add photos). They stay in the tray between sessions; click one to use it as the side, stern, bow or top photo. Claude can look through the tray and pick photos for each view through the Claude link.",
-  "pub_date": "2026-12-09T21:41:14.978Z",
+  "version": "0.8.4",
+  "notes": "0.8.4: Ships first and clearer. The top bar is now menus (File, Edit, Build ship, Model, Paint, View, More tools, Help) with sub menus, and Flatwork opens in Build ship from photos. The photo panel has Photos, View, Part and Ship menus: drop all your photos on the panel, then use Photos to pick the side, stern, bow and top. Part types have ship names (Hull, Mast, Sail, Rigging, Cannon, Gunport...) with plain explanations. The tool bar folds away (button on its left, or Shift+H).",
+  "pub_date": "2026-12-09T21:51:37.115Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcVZvZnNnVjQzTVpTQWVROTRlNXRnNkpqcVo2eDc5cVpDcG9sQ3libmc0WWdhcGVETXpPb1JRNHVCWWZ3Vno0TFRoUk02Q2RMQSt2UUZZYm42TGtQU1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUyNDc0CWZpbGU6RmxhdHdvcmtfMC44LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4zCm9lcjBISVg0aGIrVXFGOWswRFUyd2dtSHRQNkh5c240b1kxNUlhcE1xbmxCOHRGWm82YzdwLzBzeG1iODFjN3l4RGJuQjlJRFcxZmpGWmF4SjBuK0FRPT0K",
-      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.8.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcWNWb3hHVmhRUjhmbUZUeEd5R1oyT0xJNnpMbnJhT0JvN21BRTI0aWFuR1VXZzQwNzA4SldtK204UVJrQW5VTHk5TzYzZFVPSlpjU0QvQ3pMa2NCY3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUzMDk2CWZpbGU6RmxhdHdvcmtfMC44LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC40Ci9kNXJmaTZmZ1M2OW5SYU1XYzE4RzIrdjY0NTJqc0tITnBMM0xtamNFU0tyUllhVXQwQlo1WmRXU1pZK0M1c2M0eDI4OTlmcGo1L3FENmJwZjJGUUNRPT0K",
+      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.8.4_x64-setup.exe"
     }
   }
 }
