@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
-  "notes": "Picture import: click the one thing you want and everything else is dropped; the background is found by following its colour in from the edges; Keep / Remove brushes fix the edges. Texture it with the picture: colour, height, normal, roughness and AO maps made from the cut-out. Painted shapes have smoother edges, and the paint guide no longer cuts through the model.",
-  "pub_date": "2026-12-09T20:22:26.201Z",
+  "version": "0.8.0",
+  "notes": "0.8.0: Photo to Model. A new workspace that turns a photo into a textured 3D model without AI: load a side photo (plus optional stern, bow and top photos), click the suggested colour areas or draw/brush to mark parts, and give each part a type: Hull, Round, Sheet, Slab, Puff, Rungs, Wheel or Cut-out. Visible sides are textured straight from the photos; hidden sides get a texture grown from the part itself. Bake turns it into a normal mesh.",
+  "pub_date": "2026-12-09T20:54:00.889Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcVVKS2VZdVlmTGlBK0hGNlArRWdTc0t3MWpZWmxRbmVZYnBtUWthcXdzbnFiM0VCQTVtUHl4ZnhSZGQ3MUl2UGJUUWd6N2lveFJnUXdTa1NlQ2hRaUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ3NzQ1CWZpbGU6RmxhdHdvcmtfMC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4wCnpYYU1teDdqdThSV3FLVFpJQXRaSlhDTUJTYWgyWCtVa2RaRzBlVUExVXN0Rm4zRzU5alorS08xWUNxaTVKdXJEQ0lhOUFkS0NCUkFNQjlZcERBSEFBPT0K",
-      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.7.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcWI1N28zSWhmTmFORWM2SzdUSkIxSDBaL1lENGsxMU4xS0xsOERpSTV3bDVyZmIrRHMrQlNHNXVDTjh1SFdOZGVCWE82RjI0Qmc1clZoUmU0R0duV3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ5NjQwCWZpbGU6RmxhdHdvcmtfMC44LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4wCmM5T0tZd2RwSVNrZmFPcVE0dXFtd2xoSjF5WGZLMldzRjc1QnI4aEExQmNsTjBVdGVrMjZhUUZoSlFaa1hjZjM5YVQyKzlVcTgxaVk4UnU4cEVCMUFRPT0K",
+      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.8.0_x64-setup.exe"
     }
   }
 }

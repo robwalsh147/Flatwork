@@ -13,7 +13,7 @@ const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 const OUT = join(ROOT, 'github', 'flatwork-source.enc');
 const KEY_DIR = join(homedir(), '.flatwork-keys');
 const KEY_FILE = process.env.FLATWORK_KEY_FILE || join(KEY_DIR, 'flatwork-source.key');
-const SKIP = new Set(['node_modules', 'dist', 'github', 'crash-logs', 'target', '.git', '.vite', 'src-tauri/gen']); // folder names, or paths from the project root
+const SKIP = new Set(['node_modules', 'dist', 'github', 'crash-logs', 'test-photos', 'target', '.git', '.vite', 'src-tauri/gen']); // folder names, or paths from the project root
 const SKIP_FILE = (n) => /\.(exe|msi|log|pfx|key)$/i.test(n);
 
 function key() {
