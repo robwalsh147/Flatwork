@@ -1,11 +1,11 @@
 {
-  "version": "0.8.0",
-  "notes": "0.8.0: Photo to Model. A new workspace that turns a photo into a textured 3D model without AI: load a side photo (plus optional stern, bow and top photos), click the suggested colour areas or draw/brush to mark parts, and give each part a type: Hull, Round, Sheet, Slab, Puff, Rungs, Wheel or Cut-out. Visible sides are textured straight from the photos; hidden sides get a texture grown from the part itself. Bake turns it into a normal mesh.",
-  "pub_date": "2026-12-09T20:54:00.889Z",
+  "version": "0.8.1",
+  "notes": "0.8.1: Photo to Model gets Rope (rigging, cables and wires follow the lines in the photo, with spread and mirroring for shrouds) and Lathe (cannons, barrels, vases: the outline spun round its middle, solid or hollow). Smarter picking: one click takes in the areas a part surrounds, and Grow extends it over neighbouring areas of the same colour, so a hull is one click and a couple of Grows. Thin parts are guessed as Rope, and hidden sides are textured from the part's typical colour.",
+  "pub_date": "2026-12-09T21:06:54.963Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcWI1N28zSWhmTmFORWM2SzdUSkIxSDBaL1lENGsxMU4xS0xsOERpSTV3bDVyZmIrRHMrQlNHNXVDTjh1SFdOZGVCWE82RjI0Qmc1clZoUmU0R0duV3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ5NjQwCWZpbGU6RmxhdHdvcmtfMC44LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4wCmM5T0tZd2RwSVNrZmFPcVE0dXFtd2xoSjF5WGZLMldzRjc1QnI4aEExQmNsTjBVdGVrMjZhUUZoSlFaa1hjZjM5YVQyKzlVcTgxaVk4UnU4cEVCMUFRPT0K",
-      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcVZxaUQ1UWFZajJCK1FoeGkwbmg3TE9HblUyRzBtYVRXNUoxNGlILzFjelBXd1VCQmM1MXA1cCtCSFZuQlVqVGppOTF0dXJUdkFCdVo3eUxNYlF1c2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUwNDE0CWZpbGU6RmxhdHdvcmtfMC44LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4xClRmN1Z3WmdvZWUxekxPdytPVlAvYWQ5SkN4d3lmcGg1U1NSR08vVmc4Y0U1ZVFKVnVON29NQjAvdU1jTVEyTHBYRFRwb0FjZzBtSHJMMTVuRTdoUEN3PT0K",
+      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.8.1_x64-setup.exe"
     }
   }
 }
