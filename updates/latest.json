@@ -1,11 +1,11 @@
 {
-  "version": "0.5.2",
-  "notes": "Fix: installing an update no longer leaves a false crash log or a 'closed unexpectedly' message on the next launch.",
-  "pub_date": "2026-12-09T19:57:47.930Z",
+  "version": "0.6.0",
+  "notes": "Draw mode part 2: Object outlines (draw or trace the top, front and side and they combine into one solid, rounded or sharp), Paint to life (paint blobs of colour and they become rounded 3D shapes; B, [ and ]), and Import a picture (trace its outline or paint it on in a few colours).",
+  "pub_date": "2026-12-09T20:08:07.725Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcWFKVGZuNjljeHdZQWpKYUhGTm9WMmZSeFlCM2pYYjh1dEhHZ29FcmRzM3I0cWZLdGl3K0F2SGo4c0hQc2RQVHJNSHNZZ3dVQ29yUWVRakFSVjh0endFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ2MjY3CWZpbGU6RmxhdHdvcmtfMC41LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yCnZDMklKN3lqejliV1d0UGdLRENTUm84NXFmN001Vk1OZ0tzbVhGRjNDVGdLcUpuQStxbE1SeGtJWDFuQ3dneGsxZWZ0T05hWUtES2RjM0FINlhPRUNRPT0K",
-      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.5.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcVh1alNSK25qemE4aHUwTmE3eE5lUDB3NU93TkxrVlFMMXVIQUJkcEhtZURyYm00Q3hBZFBGMlZwQ2tuZGw1RlNzdnBrQlFWZXp2cjlIM1pnT2hVWkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ2ODg3CWZpbGU6RmxhdHdvcmtfMC42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wCldCTjVQNVFvNjNCeERLbjRuYzFqVXJwNzJaaGFidndZR2FpbWRuRGwzK3Q5bExuc3V6d0g2WFg4TERFejVoN09RMkFUZmZrVGpNcmFReS9ITFJmTUNBPT0K",
+      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.6.0_x64-setup.exe"
     }
   }
 }
