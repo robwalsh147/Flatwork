@@ -1,11 +1,11 @@
 {
-  "version": "0.9.0",
-  "notes": "0.9.0: Ship tools. Part > Auto-find parts finds the hull, sails and masts in your side photo, adds yards and rigs it (undo takes it all away). Part > Add mast / Add yard: drag on the side photo. Part > Rig the masts: shrouds, ratlines and stays strung to the hull sides and the next mast. View > Check the model against this photo: red is not built yet, yellow sticks out. Ship > Fit hull to photos shapes the hull to a top-down photo. Hulls get a planked deck and bow/stern length and sharpness settings.",
-  "pub_date": "2026-12-09T22:07:57.751Z",
+  "version": "0.9.1",
+  "notes": "0.9.1: Claude can use the ship tools through the Claude link (auto-find, add masts and yards, rig the masts).",
+  "pub_date": "2026-12-09T22:14:45.760Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcWN4NWY0Z05Tc3lkb0pGVWdUTVBJb0JpVUZDTnhGa2JRWndmY2MxdkdDdDhDVC8rU080dXFreGw1aFhBWUNyM3dUbE94cmFDcU5kVjRKV2UrVEdqckF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU0MDc3CWZpbGU6RmxhdHdvcmtfMC45LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS4wClZ3YVNZbXdrZ1ZqK2F4Rlo3OWN2cVI0alM3Wjl5TDJ0Mi9JcGRiV2JHa2Y0djIzdlhvNDZYRGozV0RYVUw0M2lvMDhEWDRHbHVOMFFwVjZ1WHFFTkNnPT0K",
-      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcVRvOUsrcEVlRTh4eE43VWk0dDFGWVdORm5YbnI4RDVoVENoQ3RYdExyNmhJRTBvayt2T0tTc0ZFcjVkbTdKM3NDbEw4VWZGa0FRK25lVmVxN0g3UGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU0NDg1CWZpbGU6RmxhdHdvcmtfMC45LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS4xCkIvRUN5SHM3c3RDNEZHNWp4cVBFbkdJbFNvYjRXUXVBOGdUOWhpdGpsalVDTHJMQXoyNlRuTC9uUUUyQUlPSitTZlNQc09DS3o2SkluVEo2QlpXSEFBPT0K",
+      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.9.1_x64-setup.exe"
     }
   }
 }
