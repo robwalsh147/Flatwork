@@ -1,11 +1,11 @@
 {
-  "version": "0.8.4",
-  "notes": "0.8.4: Ships first and clearer. The top bar is now menus (File, Edit, Build ship, Model, Paint, View, More tools, Help) with sub menus, and Flatwork opens in Build ship from photos. The photo panel has Photos, View, Part and Ship menus: drop all your photos on the panel, then use Photos to pick the side, stern, bow and top. Part types have ship names (Hull, Mast, Sail, Rigging, Cannon, Gunport...) with plain explanations. The tool bar folds away (button on its left, or Shift+H).",
-  "pub_date": "2026-12-09T21:51:37.115Z",
+  "version": "0.9.0",
+  "notes": "0.9.0: Ship tools. Part > Auto-find parts finds the hull, sails and masts in your side photo, adds yards and rigs it (undo takes it all away). Part > Add mast / Add yard: drag on the side photo. Part > Rig the masts: shrouds, ratlines and stays strung to the hull sides and the next mast. View > Check the model against this photo: red is not built yet, yellow sticks out. Ship > Fit hull to photos shapes the hull to a top-down photo. Hulls get a planked deck and bow/stern length and sharpness settings.",
+  "pub_date": "2026-12-09T22:07:57.751Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcWNWb3hHVmhRUjhmbUZUeEd5R1oyT0xJNnpMbnJhT0JvN21BRTI0aWFuR1VXZzQwNzA4SldtK204UVJrQW5VTHk5TzYzZFVPSlpjU0QvQ3pMa2NCY3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUzMDk2CWZpbGU6RmxhdHdvcmtfMC44LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC40Ci9kNXJmaTZmZ1M2OW5SYU1XYzE4RzIrdjY0NTJqc0tITnBMM0xtamNFU0tyUllhVXQwQlo1WmRXU1pZK0M1c2M0eDI4OTlmcGo1L3FENmJwZjJGUUNRPT0K",
-      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.8.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcWN4NWY0Z05Tc3lkb0pGVWdUTVBJb0JpVUZDTnhGa2JRWndmY2MxdkdDdDhDVC8rU080dXFreGw1aFhBWUNyM3dUbE94cmFDcU5kVjRKV2UrVEdqckF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU0MDc3CWZpbGU6RmxhdHdvcmtfMC45LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS4wClZ3YVNZbXdrZ1ZqK2F4Rlo3OWN2cVI0alM3Wjl5TDJ0Mi9JcGRiV2JHa2Y0djIzdlhvNDZYRGozV0RYVUw0M2lvMDhEWDRHbHVOMFFwVjZ1WHFFTkNnPT0K",
+      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.9.0_x64-setup.exe"
     }
   }
 }
