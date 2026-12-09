@@ -1,11 +1,11 @@
 {
-  "version": "0.6.0",
-  "notes": "Draw mode part 2: Object outlines (draw or trace the top, front and side and they combine into one solid, rounded or sharp), Paint to life (paint blobs of colour and they become rounded 3D shapes; B, [ and ]), and Import a picture (trace its outline or paint it on in a few colours).",
-  "pub_date": "2026-12-09T20:08:07.725Z",
+  "version": "0.6.1",
+  "notes": "Picture import works much better on real pictures: picks the background threshold automatically, fills shaded or shiny gaps inside the subject, drops stray specks. A single rounded outline is now as thick as it is wide instead of 4 m deep.",
+  "pub_date": "2026-12-09T20:13:30.894Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcVh1alNSK25qemE4aHUwTmE3eE5lUDB3NU93TkxrVlFMMXVIQUJkcEhtZURyYm00Q3hBZFBGMlZwQ2tuZGw1RlNzdnBrQlFWZXp2cjlIM1pnT2hVWkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ2ODg3CWZpbGU6RmxhdHdvcmtfMC42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wCldCTjVQNVFvNjNCeERLbjRuYzFqVXJwNzJaaGFidndZR2FpbWRuRGwzK3Q5bExuc3V6d0g2WFg4TERFejVoN09RMkFUZmZrVGpNcmFReS9ITFJmTUNBPT0K",
-      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZFlMWnF3YUFjcVFTd1ErYkhMcXlvTkptZlZ3TjJpdmdHTU1rU2R2SmtlN1hOWHV2dE9iZjJuRjIraTNja0Q4dTc3UU5BVzAvWDRqWlNkZWFBOGVRY2NmekhXcm90endrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ3MjEwCWZpbGU6RmxhdHdvcmtfMC42LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xCm9nK0xyUndpNE1sd2VIQzhndG9WZ0d6N2NVVVA1MkFVaWphSmpiMHJidUE2TTYvWHhyZUdzeUFtWkNpdjBaK0oveGVieXc4NGdTYXJhSFlkTHNqQUNBPT0K",
+      "url": "https://raw.githubusercontent.com/robwalsh147/Flatwork/main/updates/Flatwork_0.6.1_x64-setup.exe"
     }
   }
 }
